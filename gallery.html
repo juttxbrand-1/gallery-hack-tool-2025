@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GALLEY HACK TOOL</title>
+  <style>
+    /* Reset and Base Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: black;
+      color: white;
+      min-height: 100vh;
+      overflow-y: auto;
+    }
+
+    html {
+      overflow-y: auto;
+    }
+
+    /* Background Animation */
+    canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: -1;
+      opacity: 0.9; /* Slightly less intense */
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 450px;
+      margin: 60px auto; /* Reduced top margin slightly */
+      background: rgba(10, 10, 10, 0.9); /* Darker background */
+      border: 3px solid #33ccff; /* New border color */
+      border-radius: 20px;
+      padding: 35px 30px; /* More padding */
+      box-shadow: 0 0 70px rgba(51, 204, 255, 0.7), inset 0 0 15px rgba(51, 204, 255, 0.3); /* New shadow effect */
+      text-align: center;
+      animation: fadeIn 1.5s ease-out;
+    }
+
+    @keyframes fadeIn {
+      0% {
+        transform: translateY(-50px);
+        opacity: 0;
+      }
+      100% {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    /* Header and Logo */
+    .logo-img {
+        max-width: 120px; /* Size for the logo */
+        margin-bottom: 15px;
+        border-radius: 50%;
+        border: 4px solid #00ff99; /* Green border for logo */
+        box-shadow: 0 0 20px #00ff99;
+    }
+
+    h1 {
+      color: #33ccff; /* Primary color */
+      font-size: 45px;
+      text-shadow: 0 0 10px #33ccff, 0 0 20px #33ccff;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+
+    .subtitle {
+      font-size: 19px;
+      color: #00ff99; /* Secondary color */
+      margin-bottom: 30px;
+      font-weight: 500;
+      text-transform: uppercase;
+    }
+
+    /* Buttons */
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      margin: 12px 0;
+      padding: 18px 25px;
+      border: 2px solid #00ff99;
+      background: transparent;
+      color: #ffd700;
+      border-radius: 10px;
+      font-size: 17px;
+      font-weight: bold;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 0 5px rgba(0, 255, 153, 0.3);
+    }
+
+    /* Button Hover Effect */
+    .btn:hover {
+      background: #33ccff; /* Primary color on hover */
+      color: #000;
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 10px 30px rgba(51, 204, 255, 0.6);
+      border-color: #33ccff;
+    }
+
+    .btn i {
+      margin-right: 12px;
+      font-size: 20px;
+    }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      font-size: 14px;
+      color: #999;
+      margin-top: 30px;
+      padding-top: 15px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer a {
+        color: #00ff99;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s;
+    }
+    .footer a:hover {
+        color: #33ccff;
+    }
+
+    /* WhatsApp Channel Button Style */
+    .whatsapp-btn {
+        background: linear-gradient(45deg, #25D366, #128C7E);
+        color: white !important;
+        border: 2px solid #fff;
+        font-size: 20px;
+        margin-top: 25px;
+        box-shadow: 0 0 20px #25D366;
+    }
+    .whatsapp-btn:hover {
+        background: linear-gradient(45deg, #128C7E, #25D366);
+        box-shadow: 0 0 30px #25D366;
+    }
+
+  </style>
+
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+
+<div class="container">
+  <img src="https://via.placeholder.com/120/00ff99/000000?text=" alt="" class="logo-img">
+  <h1>JUTTXBRAND</h1>
+  <div class="subtitle"><i><b>GALLERY HACK TOOL</b></i></div>
+  
+  <a href="https://www.mediafire.com/file/ws8s1af8r1wa08l/GALLERYHACKUSINGLINK-METHODBY-TEAM-WORLDKING.7z/file" class="btn"><i class="fas fa-paint-brush"></i>DOWNLOAD NOW</a>
+  
+  <a href="https://whatsapp.com/channel/0029VbA7kvoF6smsWYzmVI0q" class="btn whatsapp-btn"><i class="fab fa-whatsapp"></i>Follow My WhatsApp Channel</a>
+
+
+  <div class="footer">
+    <b>Copyright &copy; 2025 JUTTXBRAND All Rights Reserved.</b>
+    <br>
+    <a href="https://whatsapp.com/channel/0029Vb3SOvACMY0N5PlQOO3G" target="_blank">Visit My Backup Channel</a>
+  </div>
+</div>
+
+<script>
+  const canvas = document.getElementById("bg");
+  const ctx = canvas.getContext("2d");
+
+  // Adjusted dimensions on resize
+  function setCanvasDimensions() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+  setCanvasDimensions();
+  window.addEventListener('resize', setCanvasDimensions);
+
+  const matrix = "013456789"; // Added JUTTXBRAND to the matrix for a personal touch
+  const fontSize = 18; // Slightly larger font
+  const columns = canvas.width / fontSize;
+  const drops = Array.from({ length: columns }).fill(1);
+
+  function draw() {
+    // Slower fade effect for a smoother look
+    ctx.fillStyle = "rgba(0, 0, 0, 0.05)";
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    ctx.fillStyle = "#33ccff"; // Primary glow color
+    ctx.font = `${fontSize}px monospace`;
+
+    for (let i = 0; i < drops.length; i++) {
+      const charIndex = Math.floor(Math.random() * matrix.length);
+      const text = matrix[charIndex];
+      
+      // Randomly change color for extra effect (00ff99 or 33ccff)
+      ctx.fillStyle = (Math.random() > 0.5) ? "#33ccff" : "#00ff99";
+
+      ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+      if (drops[i] * fontSize > canvas.height && Math.random() > 0.98) { // Slower reset chance
+        drops[i] = 0;
+      }
+      drops[i]++;
+    }
+  }
+
+  setInterval(draw, 40); // Slightly slower interval
+</script>
+
+</body>
+</html>
